@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T16:38:45Z",
+  "generatedAt": "2026-11-30T01:46:18Z",
   "hitRateFormula": "(CORRECT + 0.5 x PARTIALLY) / graded calls. NOT GRADED is excluded from both sides.",
   "reportCount": 32,
   "totals": {
