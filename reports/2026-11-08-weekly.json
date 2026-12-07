@@ -5,7 +5,7 @@
   "displayDate": "Sunday 08 November 2026",
   "title": "MARKET PULSE — Weekly Trading Report",
   "markdownFile": "2026-11-08-weekly.md",
-  "lastUpdated": "2026-12-03T06:01:38Z",
+  "lastUpdated": "2026-12-07T01:41:35Z",
   "marketSentiment": "NEUTRAL_BEARISH",
   "macroTheme": "Historic AI/semis rout on Democratic midterm sweep fears of data-centre restrictions; oil crashes 14% on Iran ceasefire hopes; gold surges 3% as hedge bid; October payrolls crush forecasts pushing December Fed hike to 77-80%; BoE hikes to 4.00%; VIX at 25.64 signalling sustained volatility regime shift.",
   "macroOverview": "A violent risk-off rotation defined the week ending 06 November. The S&P 500 fell 2.2% but 10 of 11 sectors were positive — the signature of narrow AI/semis concentration dragging benchmarks down. NAS100 suffered its worst day since March 2020 (-6.36%) on Thursday 05 Nov. The semiconductor index crashed 12.25%, its second-biggest drop on record. NVDA -7.6%, AVGO -8.9%, TSLA -11.3% on the week. Oil fell 14% (WTI $89.93, Brent sub-$100) as Democratic Congress raised hopes of ending the US-Iran war. Gold +3.0% on hedge bid despite ceasefire narrative. NFP +165K vs ~59K expected, unemployment 4.1%, wages +0.4% MoM, prior months revised up +84K. December Fed hike odds surged to 77-80%. BoE hiked to 4.00%, RBA and Riksbank also tightened. US30 held 200DMA (50,676) — healthiest of the four major indices.",
@@ -13,20 +13,18 @@
     {
       "symbol": "US30",
       "name": "Dow Jones Industrial Average",
-      "price": 51257.320312,
-      "previousClose": 50946.96875,
-      "change": 310.351562,
-      "changePercent": 0.6092,
-      "dayHigh": 51429.328125,
-      "dayLow": 50952.089844,
+      "price": 50760.789062,
+      "previousClose": 51160.53125,
+      "change": -399.742188,
+      "changePercent": -0.7813,
+      "dayHigh": 51372.539062,
+      "dayLow": 50641.449219,
       "yearHigh": 54744.328125,
       "yearLow": 45057.28125,
       "signal": "NEUTRAL",
       "signalStrength": 15,
       "eventImpactProbability": 85,
       "sparkline": [
-        50198.171875,
-        49097.058594,
         48147.328125,
         49595.308594,
         50018.699219,
@@ -34,25 +32,11 @@
         50774.941406,
         50823.730469,
         50935.328125,
-        51257.320312
+        51257.320312,
+        51156.871094,
+        50760.789062
       ],
       "ohlc": [
-        {
-          "date": "2026-11-13",
-          "open": 52490.6796875,
-          "high": 52521.48046875,
-          "low": 52017.859375,
-          "close": 52347.55078125,
-          "volume": 645240000
-        },
-        {
-          "date": "2026-11-16",
-          "open": 52267.05859375,
-          "high": 52324.0,
-          "low": 51511.55859375,
-          "close": 51608.171875,
-          "volume": 672220000
-        },
         {
           "date": "2026-11-17",
           "open": 51386.98046875,
@@ -140,6 +124,22 @@
           "low": 50952.08984375,
           "close": 51257.3203125,
           "volume": 538000000
+        },
+        {
+          "date": "2026-12-03",
+          "open": 50853.1015625,
+          "high": 51245.96875,
+          "low": 50736.0390625,
+          "close": 51156.87109375,
+          "volume": 585960000
+        },
+        {
+          "date": "2026-12-04",
+          "open": 51143.4296875,
+          "high": 51372.5390625,
+          "low": 50641.44921875,
+          "close": 50760.7890625,
+          "volume": 639690000
         }
       ],
       "supports": [
@@ -181,20 +181,18 @@
     {
       "symbol": "NAS100",
       "name": "Nasdaq 100",
-      "price": 27367.560547,
-      "previousClose": 27520.474609,
-      "change": -152.914062,
-      "changePercent": -0.5556,
-      "dayHigh": 27511.230469,
-      "dayLow": 27202.119141,
+      "price": 26895.390625,
+      "previousClose": 27621.5,
+      "change": -726.109375,
+      "changePercent": -2.6288,
+      "dayHigh": 27274.089844,
+      "dayLow": 26791.539062,
       "yearHigh": 31361.369141,
       "yearLow": 22841.419922,
       "signal": "NEUTRAL_BEARISH",
       "signalStrength": -55,
       "eventImpactProbability": 95,
       "sparkline": [
-        27116.259766,
-        26517.050781,
         25028.980469,
         26746.099609,
         26214.169922,
@@ -202,25 +200,11 @@
         26726.390625,
         27065.429688,
         27523.769531,
-        27367.560547
+        27367.560547,
+        27610.990234,
+        26895.390625
       ],
       "ohlc": [
-        {
-          "date": "2026-11-13",
-          "open": 28265.5390625,
-          "high": 28295.80078125,
-          "low": 27609.7109375,
-          "close": 27943.740234375,
-          "volume": 8691350000
-        },
-        {
-          "date": "2026-11-16",
-          "open": 27543.640625,
-          "high": 27621.640625,
-          "low": 27149.150390625,
-          "close": 27197.150390625,
-          "volume": 9208530000
-        },
         {
           "date": "2026-11-17",
           "open": 27229.94921875,
@@ -308,6 +292,22 @@
           "low": 27202.119140625,
           "close": 27367.560546875,
           "volume": 8325980000
+        },
+        {
+          "date": "2026-12-03",
+          "open": 27307.98046875,
+          "high": 27747.080078125,
+          "low": 27260.33984375,
+          "close": 27610.990234375,
+          "volume": 11283510000
+        },
+        {
+          "date": "2026-12-04",
+          "open": 27119.580078125,
+          "high": 27274.08984375,
+          "low": 26791.5390625,
+          "close": 26895.390625,
+          "volume": 8907170000
         }
       ],
       "supports": [
@@ -349,20 +349,18 @@
     {
       "symbol": "GER40",
       "name": "DAX Performance Index",
-      "price": 25801.240234,
-      "previousClose": 25579.410156,
-      "change": 221.830078,
-      "changePercent": 0.8672,
-      "dayHigh": 25840.179688,
-      "dayLow": 25568.539062,
+      "price": 25917.050781,
+      "previousClose": 25826.109375,
+      "change": 90.941406,
+      "changePercent": 0.3521,
+      "dayHigh": 25996.25,
+      "dayLow": 25683.289062,
       "yearHigh": 27001.669922,
       "yearLow": 21863.810547,
       "signal": "NEUTRAL",
       "signalStrength": 5,
       "eventImpactProbability": 75,
       "sparkline": [
-        25463.810547,
-        24802.779297,
         25337.269531,
         25017.810547,
         24702.130859,
@@ -370,25 +368,11 @@
         25441.240234,
         25373.679688,
         25558.800781,
-        25801.240234
+        25801.240234,
+        25812.679688,
+        25917.050781
       ],
       "ohlc": [
-        {
-          "date": "2026-11-13",
-          "open": 26697.029296875,
-          "high": 26832.8203125,
-          "low": 26678.349609375,
-          "close": 26749.94921875,
-          "volume": 50657800
-        },
-        {
-          "date": "2026-11-16",
-          "open": 26772.109375,
-          "high": 26797.189453125,
-          "low": 26598.640625,
-          "close": 26598.640625,
-          "volume": 46124000
-        },
         {
           "date": "2026-11-17",
           "open": 26387.439453125,
@@ -484,6 +468,22 @@
           "low": 25568.5390625,
           "close": 25801.240234375,
           "volume": 61192800
+        },
+        {
+          "date": "2026-12-03",
+          "open": 25882.189453125,
+          "high": 25940.44921875,
+          "low": 25716.140625,
+          "close": 25812.6796875,
+          "volume": 55870800
+        },
+        {
+          "date": "2026-12-04",
+          "open": 25721.390625,
+          "high": 25996.25,
+          "low": 25683.2890625,
+          "close": 25917.05078125,
+          "volume": 50264900
         }
       ],
       "supports": [
@@ -525,20 +525,18 @@
     {
       "symbol": "AUDUSD",
       "name": "Australian Dollar vs US Dollar",
-      "price": 0.662164,
-      "previousClose": 0.663922,
-      "change": -0.001759,
-      "changePercent": -0.2649,
-      "dayHigh": 0.664584,
-      "dayLow": 0.661726,
+      "price": 0.657635,
+      "previousClose": 0.658588,
+      "change": -0.000953,
+      "changePercent": -0.1447,
+      "dayHigh": 0.659326,
+      "dayLow": 0.657376,
       "yearHigh": 0.727738,
-      "yearLow": 0.65598,
+      "yearLow": 0.65543,
       "signal": "BEARISH",
       "signalStrength": -50,
       "eventImpactProbability": 80,
       "sparkline": [
-        0.665619,
-        0.66409,
         0.662972,
         0.663398,
         0.66279,
@@ -546,25 +544,11 @@
         0.66477,
         0.661371,
         0.662291,
-        0.662164
+        0.66358,
+        0.66204,
+        0.657635
       ],
       "ohlc": [
-        {
-          "date": "2026-11-16",
-          "open": 0.6778998970985413,
-          "high": 0.6779500246047974,
-          "low": 0.67423015832901,
-          "close": 0.6778998970985413,
-          "volume": 0
-        },
-        {
-          "date": "2026-11-17",
-          "open": 0.6736202239990234,
-          "high": 0.6749915480613708,
-          "low": 0.6720791459083557,
-          "close": 0.6737300157546997,
-          "volume": 0
-        },
         {
           "date": "2026-11-18",
           "open": 0.6739198565483093,
@@ -655,10 +639,26 @@
         },
         {
           "date": "2026-12-03",
-          "open": 0.6644518375396729,
-          "high": 0.6645843386650085,
-          "low": 0.6617258191108704,
-          "close": 0.6621639132499695,
+          "open": 0.6637065410614014,
+          "high": 0.6638783812522888,
+          "low": 0.6604801416397095,
+          "close": 0.6635801792144775,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-04",
+          "open": 0.6620000004768372,
+          "high": 0.6628134846687317,
+          "low": 0.655430018901825,
+          "close": 0.6620398759841919,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-07",
+          "open": 0.6585879921913147,
+          "high": 0.6593261361122131,
+          "low": 0.6573757529258728,
+          "close": 0.6576351523399353,
           "volume": 0
         }
       ],
@@ -701,20 +701,18 @@
     {
       "symbol": "GBPCAD",
       "name": "British Pound vs Canadian Dollar",
-      "price": 1.84893,
-      "previousClose": 1.85225,
-      "change": -0.00332,
-      "changePercent": -0.1792,
-      "dayHigh": 1.85265,
-      "dayLow": 1.84827,
+      "price": 1.84722,
+      "previousClose": 1.84838,
+      "change": -0.00116,
+      "changePercent": -0.0628,
+      "dayHigh": 1.84945,
+      "dayLow": 1.8441,
       "yearHigh": 1.90406,
       "yearLow": 1.8018,
       "signal": "NEUTRAL",
       "signalStrength": -5,
       "eventImpactProbability": 55,
       "sparkline": [
-        1.87683,
-        1.87737,
         1.8722,
         1.8713,
         1.86354,
@@ -722,25 +720,11 @@
         1.86631,
         1.86226,
         1.85751,
-        1.84893
+        1.85236,
+        1.85038,
+        1.84722
       ],
       "ohlc": [
-        {
-          "date": "2026-11-16",
-          "open": 1.8855799436569214,
-          "high": 1.8878899812698364,
-          "low": 1.8832000494003296,
-          "close": 1.8855899572372437,
-          "volume": 0
-        },
-        {
-          "date": "2026-11-17",
-          "open": 1.8849400281906128,
-          "high": 1.8885200023651123,
-          "low": 1.8843200206756592,
-          "close": 1.8847899436950684,
-          "volume": 0
-        },
         {
           "date": "2026-11-18",
           "open": 1.8881700038909912,
@@ -831,10 +815,26 @@
         },
         {
           "date": "2026-12-03",
-          "open": 1.851789951324463,
-          "high": 1.8526500463485718,
-          "low": 1.848270058631897,
-          "close": 1.84893000125885,
+          "open": 1.851989984512329,
+          "high": 1.8532700538635254,
+          "low": 1.8482199907302856,
+          "close": 1.8523600101470947,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1.8502099514007568,
+          "high": 1.8503199815750122,
+          "low": 1.8432999849319458,
+          "close": 1.8503799438476562,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-07",
+          "open": 1.8483799695968628,
+          "high": 1.8494499921798706,
+          "low": 1.844099998474121,
+          "close": 1.8472199440002441,
           "volume": 0
         }
       ],
@@ -877,20 +877,18 @@
     {
       "symbol": "XAGUSD",
       "name": "Silver Spot",
-      "price": 45.625,
-      "previousClose": 45.57,
-      "change": 0.055,
-      "changePercent": 0.1207,
-      "dayHigh": 46.130001,
-      "dayLow": 44.32,
+      "price": 46.369999,
+      "previousClose": 46.123001,
+      "change": 0.246998,
+      "changePercent": 0.5355,
+      "dayHigh": 47.415001,
+      "dayLow": 45.985001,
       "yearHigh": 121.300003,
       "yearLow": 40.051998,
       "signal": "NEUTRAL",
       "signalStrength": -15,
       "eventImpactProbability": 70,
       "sparkline": [
-        44.318001,
-        41.035,
         43.146999,
         40.759998,
         40.051998,
@@ -898,25 +896,11 @@
         42.917999,
         42.798,
         44.237,
-        45.625
+        45.925999,
+        45.682999,
+        46.369999
       ],
       "ohlc": [
-        {
-          "date": "2026-11-13",
-          "open": 49.67499923706055,
-          "high": 49.67499923706055,
-          "low": 48.36000061035156,
-          "close": 49.03099822998047,
-          "volume": 175
-        },
-        {
-          "date": "2026-11-16",
-          "open": 47.83000183105469,
-          "high": 47.83000183105469,
-          "low": 46.46500015258789,
-          "close": 46.78499984741211,
-          "volume": 76
-        },
         {
           "date": "2026-11-17",
           "open": 47.375,
@@ -1003,15 +987,31 @@
           "high": 44.474998474121094,
           "low": 42.0,
           "close": 44.23699951171875,
-          "volume": 690
+          "volume": 116
         },
         {
           "date": "2026-12-03",
-          "open": 44.724998474121094,
-          "high": 46.130001068115234,
-          "low": 44.31999969482422,
-          "close": 45.625,
-          "volume": 16377
+          "open": 44.0099983215332,
+          "high": 46.415000915527344,
+          "low": 43.959999084472656,
+          "close": 45.92599868774414,
+          "volume": 749
+        },
+        {
+          "date": "2026-12-04",
+          "open": 45.58000183105469,
+          "high": 45.68299865722656,
+          "low": 42.810001373291016,
+          "close": 45.68299865722656,
+          "volume": 749
+        },
+        {
+          "date": "2026-12-06",
+          "open": 46.619998931884766,
+          "high": 47.415000915527344,
+          "low": 45.98500061035156,
+          "close": 46.369998931884766,
+          "volume": 8426
         }
       ],
       "supports": [
@@ -1053,20 +1053,18 @@
     {
       "symbol": "XAUUSD",
       "name": "Gold Spot",
-      "price": 3677.800049,
-      "previousClose": 3688.100098,
-      "change": -10.300049,
-      "changePercent": -0.2793,
-      "dayHigh": 3704.5,
-      "dayLow": 3662.899902,
+      "price": 3798.699951,
+      "previousClose": 3783.300049,
+      "change": 15.399902,
+      "changePercent": 0.407,
+      "dayHigh": 3847.800049,
+      "dayLow": 3781.699951,
       "yearHigh": 5586.200195,
       "yearLow": 3425.199951,
       "signal": "NEUTRAL",
       "signalStrength": 0,
       "eventImpactProbability": 85,
       "sparkline": [
-        3685.5,
-        3515.399902,
         3651.399902,
         3561.899902,
         3535.800049,
@@ -1074,25 +1072,11 @@
         3665.800049,
         3627.699951,
         3679.5,
-        3677.899902
+        3770.899902,
+        3783.300049,
+        3798.699951
       ],
       "ohlc": [
-        {
-          "date": "2026-11-13",
-          "open": 3883.300048828125,
-          "high": 3927.199951171875,
-          "low": 3871.10009765625,
-          "close": 3886.300048828125,
-          "volume": 155960
-        },
-        {
-          "date": "2026-11-16",
-          "open": 3869.699951171875,
-          "high": 3904.300048828125,
-          "low": 3835.199951171875,
-          "close": 3853.0,
-          "volume": 164010
-        },
         {
           "date": "2026-11-17",
           "open": 3859.5,
@@ -1179,15 +1163,31 @@
           "high": 3706.0,
           "low": 3594.800048828125,
           "close": 3679.5,
-          "volume": 144623
+          "volume": 131884
         },
         {
           "date": "2026-12-03",
           "open": 3687.10009765625,
-          "high": 3704.5,
+          "high": 3803.60009765625,
           "low": 3662.89990234375,
-          "close": 3677.89990234375,
-          "volume": 32357
+          "close": 3770.89990234375,
+          "volume": 217253
+        },
+        {
+          "date": "2026-12-04",
+          "open": 3759.10009765625,
+          "high": 3821.800048828125,
+          "low": 3653.60009765625,
+          "close": 3783.300048828125,
+          "volume": 217253
+        },
+        {
+          "date": "2026-12-06",
+          "open": 3825.60009765625,
+          "high": 3847.800048828125,
+          "low": 3781.699951171875,
+          "close": 3798.699951171875,
+          "volume": 19951
         }
       ],
       "supports": [
